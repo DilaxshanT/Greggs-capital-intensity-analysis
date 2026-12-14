@@ -499,6 +499,10 @@ def build_scorecard(wb, ar, br):
     bar.set_categories(Reference(ws, min_col=1, min_row=11, max_row=14))
     bar.legend = None
     bar.y_axis.number_format = "0.0%"
+    bar.x_axis.tickLblPos = "low"  # keep category labels clear of the negative bars
+    bar.series[0].invertIfNegative = False  # otherwise Excel draws the negative bars white
+    bar.series[0].graphicalProperties.solidFill = "7F7F7F"
+    bar.series[0].graphicalProperties.line.solidFill = "7F7F7F"
     bar.height, bar.width = 7, 16
     _tidy_chart(bar)
     ws.add_chart(bar, "D10")
