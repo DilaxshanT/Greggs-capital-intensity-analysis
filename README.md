@@ -1,5 +1,7 @@
 # Greggs plc: was growth bought with capital rather than earned through margin?
 
+**Two-page summary:** [`summary/SUMMARY.md`](summary/SUMMARY.md) ([PDF](summary/Greggs_Project_Summary.pdf))
+
 An independent financial analysis of Greggs plc (LSE: GRG), the UK food-to-go chain, built in Python and Excel from Greggs' own published results.
 
 > **Hypothesis.** Greggs' growth since 2022 has been funded mainly by capital-intensive expansion (new shops and supply-chain capacity) rather than by margin improvement, so returns on capital will fall as the new capital lands on the balance sheet.
@@ -75,6 +77,7 @@ data/            Reported figures (CSV) and SOURCES.md, with a link to every doc
 analysis/        greggs.py (shared functions), checks.py, stage1_ex_ante.py, stage2_ex_post.py, build_excel.py
 model/           greggs_model.xlsx: the same analysis in Excel, with live formulas
 outputs/         Charts, tables, the Stage 1 prediction and the Stage 2 scorecard
+summary/         Two-page project summary (Markdown and PDF)
 ```
 
 ### Run it
