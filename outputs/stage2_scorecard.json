@@ -1,0 +1,112 @@
+{
+  "scorecard": [
+    {
+      "prediction": "P1 ROCE falls below FY2024",
+      "predicted": "16.3% (range 15.7-16.8%)",
+      "actual": "16.0%",
+      "result": "Correct",
+      "in_range": true
+    },
+    {
+      "prediction": "P2 Asset turnover falls",
+      "predicted": "2.016x",
+      "actual": "2.005x (FY2024 2.158x)",
+      "result": "Correct"
+    },
+    {
+      "prediction": "P3 No margin improvement",
+      "predicted": "8.06%",
+      "actual": "7.99% (FY2024 9.42%)",
+      "result": "Correct"
+    },
+    {
+      "prediction": "P4 Capex >10% of revenue and >2x owned depreciation",
+      "predicted": ">10% and >2x",
+      "actual": "13.4% and 3.0x",
+      "result": "Correct"
+    },
+    {
+      "prediction": "P5 Lower turnover is the main driver of the FY2025 fall",
+      "predicted": ">50% of the fall from turnover",
+      "actual": "turnover 31%, margin 69%",
+      "result": "Wrong"
+    }
+  ],
+  "margin_bridges": [
+    {
+      "from": 2024,
+      "to": 2025,
+      "pbt_margin_change_pp": -1.4312716385497808,
+      "ebitda_contribution_pp": -0.46348883797165996,
+      "da_contribution_pp": -0.5156403090755131,
+      "finance_contribution_pp": -0.45214249150260916,
+      "ebitda_share_pct": 32.383010009286885,
+      "da_share_pct": 36.02672582808806,
+      "finance_share_pct": 31.59026416262515
+    },
+    {
+      "from": 2022,
+      "to": 2025,
+      "pbt_margin_change_pp": -1.8121254719120294,
+      "ebitda_contribution_pp": -1.6594233238457612,
+      "da_contribution_pp": 0.1692486910752793,
+      "finance_contribution_pp": -0.32195083914154465,
+      "ebitda_share_pct": 91.57331264125173,
+      "da_share_pct": -9.339788756277443,
+      "finance_share_pct": 17.766476115025547
+    }
+  ],
+  "fy2025_roce_fall_full_split_pp": {
+    "turnover_pp": -1.332297848649101,
+    "depreciation_pp": -1.0739771772632751,
+    "finance_cost_pp": -0.9417237329939698,
+    "operating_ebitda_pp": -0.9653559373399215,
+    "capital_linked_total_pp": -3.3479987589063462,
+    "capital_linked_share_pct": 77.6193704130099
+  },
+  "bridges": [
+    {
+      "from": 2024,
+      "to": 2025,
+      "roce_start_pct": 20.33535115444367,
+      "roce_end_pct": 16.021996458197407,
+      "change_pp": -4.3133546962462646,
+      "margin_effect_pp": -2.9810568475971637,
+      "turnover_effect_pp": -1.332297848649101,
+      "margin_share_pct": 69.11225849781042,
+      "turnover_share_pct": 30.887741502189588
+    },
+    {
+      "from": 2022,
+      "to": 2025,
+      "roce_start_pct": 21.008641450630403,
+      "roce_end_pct": 16.021996458197407,
+      "change_pp": -4.986644992432996,
+      "margin_effect_pp": -3.7613210038575073,
+      "turnover_effect_pp": -1.2253239885754952,
+      "margin_share_pct": 75.42788808036542,
+      "turnover_share_pct": 24.5721119196347
+    },
+    {
+      "from": 2021,
+      "to": 2025,
+      "roce_start_pct": 22.981611553942074,
+      "roce_end_pct": 16.021996458197407,
+      "change_pp": -6.959615095744667,
+      "margin_effect_pp": -7.586136817128729,
+      "turnover_effect_pp": 0.6265217213840596,
+      "margin_share_pct": 109.0022467157291,
+      "turnover_share_pct": -9.00224671572908
+    }
+  ],
+  "incremental_roce_fy2022_to_fy2025_pct": 6.4,
+  "incremental_roce_fy2024_to_fy2025_pct": -12.8,
+  "capital_employed_forecast_vs_actual": {
+    "forecast": 1124.5,
+    "actual": 1136.3
+  },
+  "pbt_central_forecast_vs_actual": {
+    "forecast": 173.4,
+    "actual": 171.9
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "written_with_data_published_up_to": "2026-02-28",
+  "hypothesis": "Greggs' growth since 2022 has been funded mainly by capital-intensive expansion (new shops, supply-chain capacity) rather than by margin improvement, so returns on capital will fall as the new capital comes onto the balance sheet.",
+  "testable_predictions": {
+    "P1_roce_falls": "FY2025 underlying ROCE below FY2024's 20.3%; central 16.3%, range 15.7%-16.8%",
+    "P2_turnover_falls": "FY2025 asset turnover below FY2024's 2.16x (central 2.016x)",
+    "P3_no_margin_improvement": "FY2025 PBT margin not above FY2024's 9.42% (central 8.06%)",
+    "P4_capex_intensity": "FY2025 capex above 10% of revenue and above 2x owned-asset depreciation",
+    "P5_turnover_is_main_driver": "Lower asset turnover explains more than half of the FY2024-FY2025 fall in ROCE"
+  },
+  "forecast": {
+    "inputs": {
+      "fy2025_revenue": 2151.0,
+      "h1_2025_underlying_pbt": 63.5,
+      "h2_2024_underlying_pbt": 115.7,
+      "capital_employed_fy2024": 1009.5,
+      "capital_employed_h1_2025": 1044.6,
+      "h2_capex": 127.9,
+      "h2_owned_depreciation": 48.0,
+      "capital_employed_fy2025_forecast": 1124.5,
+      "avg_capital_employed_fy2025_forecast": 1067.0
+    },
+    "scenarios": {
+      "bear": {
+        "h2_pbt_growth_pct": -10.0,
+        "underlying_pbt": 167.6,
+        "roce_pct": 15.7,
+        "pbt_margin_pct": 7.79,
+        "asset_turnover_x": 2.016
+      },
+      "central": {
+        "h2_pbt_growth_pct": -5.0,
+        "underlying_pbt": 173.4,
+        "roce_pct": 16.3,
+        "pbt_margin_pct": 8.06,
+        "asset_turnover_x": 2.016
+      },
+      "bull": {
+        "h2_pbt_growth_pct": 0.0,
+        "underlying_pbt": 179.2,
+        "roce_pct": 16.8,
+        "pbt_margin_pct": 8.33,
+        "asset_turnover_x": 2.016
+      }
+    }
+  },
+  "roce_bridges": [
+    {
+      "from": 2022,
+      "to": 2024,
+      "roce_start_pct": 21.008641450630403,
+      "roce_end_pct": 20.33535115444367,
+      "change_pp": -0.6732902961867318,
+      "margin_effect_pp": -0.819065955739308,
+      "turnover_effect_pp": 0.1457756595525749,
+      "margin_share_pct": 121.65123430089456,
+      "turnover_share_pct": -21.651234300894362
+    },
+    {
+      "from": 2023,
+      "to": 2024,
+      "roce_start_pct": 21.12755905511811,
+      "roce_end_pct": 20.33535115444367,
+      "change_pp": -0.7922079006744376,
+      "margin_effect_pp": 0.34365790621079595,
+      "turnover_effect_pp": -1.1358658068852356,
+      "margin_share_pct": -43.37976254948058,
+      "turnover_share_pct": 143.37976254948086
+    },
+    {
+      "from": "FY2024",
+      "to": "LTM H1 2025",
+      "roce_start_pct": 21.106868814175034,
+      "roce_end_pct": 18.63366954351669,
+      "change_pp": -2.4731992706583448,
+      "margin_effect_pp": -1.7906922286251301,
+      "turnover_effect_pp": -0.6825070420332149,
+      "margin_share_pct": 72.40387985997032,
+      "turnover_share_pct": 27.59612014002969
+    }
+  ],
+  "incremental_roce": {
+    "fy2022_to_fy2024_pct": 18.2,
+    "fy2022_to_ltm_h1_2025_pct": 12.1
+  }
+}
